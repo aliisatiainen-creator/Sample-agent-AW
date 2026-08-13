@@ -20,6 +20,7 @@ import { LiveOrderTape } from './components/LiveOrderTape';
 import { EconomicCalendar } from './components/EconomicCalendar';
 import { ProMacroPulse } from './components/ProMacroPulse';
 import { PaperTradingDrawer } from './components/PaperTradingDrawer';
+import { DisqusForum } from './components/DisqusForum';
 import {
   INDICES_DATA,
   SUB_INDICES_LINKS,
@@ -238,6 +239,9 @@ export default function App() {
 
       {/* Main Container */}
       <main className="flex-grow w-full max-w-[1400px] mx-auto px-4 sm:px-8 py-6 flex flex-col gap-8">
+        {/* Disqus Discussion Forum at the top of the landing page */}
+        <DisqusForum darkMode={darkMode} />
+
         {/* Macro Pulse Banner */}
         <ProMacroPulse darkMode={darkMode} />
 
